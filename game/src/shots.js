@@ -61,7 +61,7 @@ export function applyShotScene(state, name) {
     state.stats[0].shots = 10; state.stats[0].onTarget = 6;
   } else if (name === 'goal') {
     state.score = [3, 1];
-    state.clockMinute = 78.7;
+    state.clockMinute = 71.7;
     place(state, 0, 6, 1065, 430, 0.58);
     place(state, 0, 5, 990, 300, 0.66);
     place(state, 1, 0, 1138, 330, 0.88).slideTimer = 0.5;

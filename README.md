@@ -51,6 +51,9 @@ The game's own source lives in `game/src/`, one file per job:
 `main.ts` at the root hands the game in: it copies `game/` and `screenshots/`
 to the output and writes the dossier with the vendored make.fun library.
 
+The cover screenshot catches the move at 67:24 — Rune on the ball, the lane
+to Kova drawn open, both goals and both teams in frame.
+
 ## License
 
 MIT — see LICENSE.
